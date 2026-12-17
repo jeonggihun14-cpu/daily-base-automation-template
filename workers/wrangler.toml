@@ -1,0 +1,3 @@
+name = "daily-base-quick-inbox"
+main = "quick_inbox_worker.js"
+compatibility_date = "2026-12-01"

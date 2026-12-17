@@ -1,0 +1,27 @@
+{
+  "target": "student",
+  "planners": {
+    "student": {
+      "label": "Daily Base · 대학생용",
+      "tasks_db": "YOUR_STUDENT_TASKS_DB_ID",
+      "habits_db": "YOUR_STUDENT_HABITS_DB_ID",
+      "journal_db": "YOUR_STUDENT_JOURNAL_DB_ID",
+      "subs_db": "YOUR_STUDENT_SUBS_DB_ID",
+      "ledger_db": "YOUR_STUDENT_LEDGER_DB_ID",
+      "admin_db": "YOUR_STUDENT_ADMIN_DB_ID",
+      "medical_db": "YOUR_STUDENT_MEDICAL_DB_ID",
+      "media_db": "YOUR_STUDENT_MEDIA_DB_ID"
+    },
+    "office": {
+      "label": "Daily Base · 직장인용",
+      "tasks_db": "YOUR_OFFICE_TASKS_DB_ID",
+      "habits_db": "YOUR_OFFICE_HABITS_DB_ID",
+      "journal_db": "YOUR_OFFICE_JOURNAL_DB_ID",
+      "subs_db": "YOUR_OFFICE_SUBS_DB_ID",
+      "ledger_db": "YOUR_OFFICE_LEDGER_DB_ID",
+      "admin_db": "YOUR_OFFICE_ADMIN_DB_ID",
+      "medical_db": "YOUR_OFFICE_MEDICAL_DB_ID",
+      "media_db": "YOUR_OFFICE_MEDIA_DB_ID"
+    }
+  }
+}
